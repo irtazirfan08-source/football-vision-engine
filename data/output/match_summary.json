@@ -1,0 +1,151 @@
+{
+    "match_overview": {
+        "total_tracked_players": 20,
+        "avg_territory_dominance": {
+            "team_1_blue_pct": 46.5,
+            "team_2_red_pct": 53.5
+        }
+    },
+    "players": {
+        "player_1": {
+            "team": 2,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 21.06,
+            "distance_covered_meters": 254.9,
+            "active_duration_seconds": 15.7
+        },
+        "player_2": {
+            "team": 2,
+            "top_speed_kmh": 30.8,
+            "avg_speed_kmh": 19.25,
+            "distance_covered_meters": 227.6,
+            "active_duration_seconds": 15.7
+        },
+        "player_3": {
+            "team": 1,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 21.12,
+            "distance_covered_meters": 283.5,
+            "active_duration_seconds": 15.7
+        },
+        "player_4": {
+            "team": 2,
+            "top_speed_kmh": 28.0,
+            "avg_speed_kmh": 18.07,
+            "distance_covered_meters": 95.0,
+            "active_duration_seconds": 15.7
+        },
+        "player_5": {
+            "team": 2,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 14.49,
+            "distance_covered_meters": 76.7,
+            "active_duration_seconds": 15.5
+        },
+        "player_6": {
+            "team": 2,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 13.81,
+            "distance_covered_meters": 97.6,
+            "active_duration_seconds": 4.9
+        },
+        "player_7": {
+            "team": 2,
+            "top_speed_kmh": 28.0,
+            "avg_speed_kmh": 14.97,
+            "distance_covered_meters": 70.9,
+            "active_duration_seconds": 15.7
+        },
+        "player_8": {
+            "team": 1,
+            "top_speed_kmh": 0.0,
+            "avg_speed_kmh": 0.0,
+            "distance_covered_meters": 0.0,
+            "active_duration_seconds": 0.1
+        },
+        "player_9": {
+            "team": 2,
+            "top_speed_kmh": 0.0,
+            "avg_speed_kmh": 0.0,
+            "distance_covered_meters": 0.0,
+            "active_duration_seconds": 0.5
+        },
+        "player_10": {
+            "team": 1,
+            "top_speed_kmh": 30.8,
+            "avg_speed_kmh": 17.67,
+            "distance_covered_meters": 164.7,
+            "active_duration_seconds": 13.2
+        },
+        "player_11": {
+            "team": 2,
+            "top_speed_kmh": 28.0,
+            "avg_speed_kmh": 12.52,
+            "distance_covered_meters": 89.5,
+            "active_duration_seconds": 10.3
+        },
+        "player_12": {
+            "team": 1,
+            "top_speed_kmh": 25.2,
+            "avg_speed_kmh": 2.59,
+            "distance_covered_meters": 3.4,
+            "active_duration_seconds": 2.8
+        },
+        "player_13": {
+            "team": 1,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 16.55,
+            "distance_covered_meters": 89.5,
+            "active_duration_seconds": 10.3
+        },
+        "player_14": {
+            "team": 1,
+            "top_speed_kmh": 28.0,
+            "avg_speed_kmh": 14.16,
+            "distance_covered_meters": 52.8,
+            "active_duration_seconds": 9.6
+        },
+        "player_15": {
+            "team": 2,
+            "top_speed_kmh": 36.0,
+            "avg_speed_kmh": 16.62,
+            "distance_covered_meters": 63.6,
+            "active_duration_seconds": 7.8
+        },
+        "player_16": {
+            "team": 1,
+            "top_speed_kmh": 0.0,
+            "avg_speed_kmh": 0.0,
+            "distance_covered_meters": 0.0,
+            "active_duration_seconds": 0.1
+        },
+        "player_17": {
+            "team": 1,
+            "top_speed_kmh": 28.6,
+            "avg_speed_kmh": 15.36,
+            "distance_covered_meters": 65.4,
+            "active_duration_seconds": 7.4
+        },
+        "player_18": {
+            "team": 2,
+            "top_speed_kmh": 28.0,
+            "avg_speed_kmh": 17.96,
+            "distance_covered_meters": 4.7,
+            "active_duration_seconds": 0.6
+        },
+        "player_19": {
+            "team": 1,
+            "top_speed_kmh": 0.0,
+            "avg_speed_kmh": 0.0,
+            "distance_covered_meters": 0.0,
+            "active_duration_seconds": 0.0
+        },
+        "player_20": {
+            "team": 2,
+            "top_speed_kmh": 23.3,
+            "avg_speed_kmh": 8.06,
+            "distance_covered_meters": 1.9,
+            "active_duration_seconds": 0.9
+        }
+    }
+}

@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Deep learning weights (>100MB)
+*.pt
+yolov8x.pt
+
+# Large media files and outputs
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+
+# OS / Editor temporary files
+.vscode/
+.DS_Store
+Thumbs.db
